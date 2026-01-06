@@ -1,0 +1,201 @@
+@model Store.Models.ViewModels.RegisterViewModel
+
+@{
+    ViewData["Title"] = "إنشاء حساب";
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-success text-white text-center py-4">
+                    <h1 class="mb-0 fw-bold">
+                        <i class="bi bi-person-plus me-2"></i>
+                        @ViewData["Title"]
+                    </h1>
+                    <p class="mb-0 mt-2 small">انضم إلينا واستمتع بتجربة تسوق مميزة مع عروض حصرية</p>
+                </div>
+                <div class="card-body p-4">
+                    @if (ViewData.ModelState.Any(x => x.Value.Errors.Any()))
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                            <strong>خطأ في إنشاء الحساب:</strong>
+                            <ul class="mb-0 mt-2">
+                                @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                                {
+                                    <li>@error.ErrorMessage</li>
+                                }
+                            </ul>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <h4 class="mb-4 text-dark">
+                                <i class="bi bi-stars me-2"></i>
+                                انضم إلى عائلتنا!
+                            </h4>
+                            <p class="text-muted mb-4">سجل حسابك الآن واحصل على مزايا حصرية مثل الشحن المجاني والعروض الخاصة.</p>
+
+                            <div class="mb-4">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-truck text-primary fs-4 me-3"></i>
+                                    <div>
+                                        <h6 class="mb-0">شحن مجاني</h6>
+                                        <small class="text-muted">على الطلبات فوق 500 ريال</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="bi bi-gift text-success fs-4 me-3"></i>
+                                    <div>
+                                        <h6 class="mb-0">عروض حصرية</h6>
+                                        <small class="text-muted">خصومات تصل إلى 50%</small>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-headset text-info fs-4 me-3"></i>
+                                    <div>
+                                        <h6 class="mb-0">دعم فني 24/7</h6>
+                                        <small class="text-muted">مساعدة فورية عند الحاجة</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <form method="post" asp-action="Register" class="user-form">
+                                <div class="mb-4">
+                                    <label for="fullName" class="form-label fw-bold">
+                                        <i class="bi bi-person me-2"></i>
+                                        الاسم الكامل
+                                    </label>
+                                    <input type="text" class="form-control form-control-lg shadow-sm" id="fullName" name="FullName" asp-for="FullName" required placeholder="أدخل اسمك الكامل" style="border-radius: 10px;">
+                                    <div class="invalid-feedback">
+                                        يرجى إدخال الاسم الكامل.
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="email" class="form-label fw-bold">
+                                        <i class="bi bi-envelope me-2"></i>
+                                        البريد الإلكتروني
+                                    </label>
+                                    <input type="email" class="form-control form-control-lg shadow-sm" id="email" name="Email" asp-for="Email" required placeholder="أدخل بريدك الإلكتروني" style="border-radius: 10px;">
+                                    <div class="invalid-feedback">
+                                        يرجى إدخال بريد إلكتروني صحيح.
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="password" class="form-label fw-bold">
+                                        <i class="bi bi-lock me-2"></i>
+                                        كلمة المرور
+                                    </label>
+                                    <div class="input-group">
+                                        <input type="password" class="form-control form-control-lg shadow-sm" id="password" name="Password" asp-for="Password" required placeholder="أدخل كلمة مرور قوية" style="border-radius: 10px 0 0 10px;">
+                                        <button class="btn btn-outline-secondary" type="button" id="togglePassword" style="border-radius: 0 10px 10px 0;">
+                                            <i class="bi bi-eye"></i>
+                                        </button>
+                                    </div>
+                                    <div class="invalid-feedback">
+                                        يرجى إدخال كلمة مرور قوية (حد أدنى 6 أحرف).
+                                    </div>
+                                    <small class="text-muted mt-1">يجب أن تحتوي على أحرف كبيرة وصغيرة وأرقام</small>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="confirmPassword" class="form-label fw-bold">
+                                        <i class="bi bi-lock-fill me-2"></i>
+                                        تأكيد كلمة المرور
+                                    </label>
+                                    <input type="password" class="form-control form-control-lg shadow-sm" id="confirmPassword" name="ConfirmPassword" asp-for="ConfirmPassword" required placeholder="أعد إدخال كلمة المرور" style="border-radius: 10px;">
+                                    <div class="invalid-feedback">
+                                        يرجى تأكيد كلمة المرور.
+                                    </div>
+                                </div>
+
+                                <div class="mb-4 form-check">
+                                    <input type="checkbox" class="form-check-input" id="agreeTerms" required>
+                                    <label class="form-check-label" for="agreeTerms">
+                                        أوافق على <a href="#" class="text-decoration-none">الشروط والأحكام</a> و <a href="#" class="text-decoration-none">سياسة الخصوصية</a>
+                                    </label>
+                                    <div class="invalid-feedback">
+                                        يجب الموافقة على الشروط والأحكام.
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-success btn-lg w-100 mb-3 fw-bold shadow-sm" style="border-radius: 10px;">
+                                    <i class="bi bi-person-plus me-2"></i>
+                                    إنشاء الحساب
+                                </button>
+                            </form>
+
+                            <div class="text-center">
+                                <p class="mb-2 text-muted">لديك حساب بالفعل؟</p>
+                                <a href="@Url.Action("Login", "Account")" class="btn btn-outline-primary btn-sm px-4 py-2" style="border-radius: 20px;">
+                                    <i class="bi bi-box-arrow-in-right me-1"></i>
+                                    تسجيل الدخول
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="@Url.Action("Index", "Home")" class="btn btn-outline-primary px-4 py-2" style="border-radius: 20px;">
+                    <i class="bi bi-house me-1"></i>
+                    العودة إلى الصفحة الرئيسية
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Toggle password visibility
+        document.getElementById('togglePassword').addEventListener('click', function() {
+            const passwordField = document.getElementById('password');
+            const icon = this.querySelector('i');
+
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+                icon.classList.remove('bi-eye');
+                icon.classList.add('bi-eye-slash');
+            } else {
+                passwordField.type = 'password';
+                icon.classList.remove('bi-eye-slash');
+                icon.classList.add('bi-eye');
+            }
+        });
+
+        // Password confirmation validation
+        document.getElementById('confirmPassword').addEventListener('input', function() {
+            const password = document.getElementById('password').value;
+            const confirmPassword = this.value;
+            if (password !== confirmPassword) {
+                this.setCustomValidity('كلمة المرور غير متطابقة');
+            } else {
+                this.setCustomValidity('');
+            }
+        });
+
+        // Form validation
+        (function() {
+            'use strict';
+            const forms = document.querySelectorAll('.user-form');
+            Array.prototype.slice.call(forms).forEach(function(form) {
+                form.addEventListener('submit', function(event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                    }
+                    form.classList.add('was-validated');
+                }, false);
+            });
+        })();
+    </script>
+}

@@ -1,0 +1,594 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\orders\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\orders\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\admin\\createuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\account\\addaddress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\account\\addaddress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\outfits\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\outfits\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\appdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\appdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\outfits\\outfititem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\outfits\\outfititem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\outfits\\outfits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\outfits\\outfits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\models\\orders\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\models\\orders\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\controllers\\dashcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\controllers\\dashcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\admin\\dash\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\admin\\dash\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|c:\\users\\lenovo\\projects\\asp\\store\\store\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7E249049-7EA5-4EC5-A60A-14844C0BDA84}|Store\\Store.csproj|solutionrelative:store\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\User.cs",
+              "RelativeToolTip": "Store\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:51:37.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Store\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Store\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T10:10:49.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Admin\\CreateUser.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Admin\\CreateUser.cshtml",
+              "RelativeToolTip": "Store\\Views\\Admin\\CreateUser.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T10:03:22.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Store\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\DataSeeder.cs",
+              "RelativeToolTip": "Store\\DataSeeder.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA0wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T09:28:14.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Outfits\\Index.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Outfits\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Outfits\\Index.cshtml",
+              "RelativeToolTip": "Store\\Views\\Outfits\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T17:55:22.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Outfits.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Outfits\\Outfits.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Outfits\\Outfits.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Outfits\\Outfits.cs",
+              "RelativeToolTip": "Store\\Models\\Outfits\\Outfits.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:37:14.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OutfitItem.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Outfits\\OutfitItem.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Outfits\\OutfitItem.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Outfits\\OutfitItem.cs",
+              "RelativeToolTip": "Store\\Models\\Outfits\\OutfitItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:37:32.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Orders\\Order.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Orders\\Order.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Orders\\Order.cs",
+              "RelativeToolTip": "Store\\Models\\Orders\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:36:29.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Store\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Store\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T17:26:32.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\ProductImage.cs",
+              "RelativeToolTip": "Store\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:36:02.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Store\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Store\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAjwBgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T13:22:25.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Address.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Address.cs",
+              "RelativeToolTip": "Store\\Models\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T16:56:45.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Program.cs",
+              "RelativeDocumentMoniker": "Store\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Program.cs",
+              "RelativeToolTip": "Store\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:14:06.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Store\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Store\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAkwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T07:14:35.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Store\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAUwMUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T19:19:47.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\ReadMe.txt",
+              "RelativeDocumentMoniker": "Store\\ReadMe.txt",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\ReadMe.txt",
+              "RelativeToolTip": "Store\\ReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-04T06:07:16.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Store\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAUwPIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T11:40:31.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddAddress.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Account\\AddAddress.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Account\\AddAddress.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Account\\AddAddress.cshtml",
+              "RelativeToolTip": "Store\\Views\\Account\\AddAddress.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T07:20:38.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Store\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T13:15:02.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Orders\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Orders\\Details.cshtml",
+              "RelativeToolTip": "Store\\Views\\Orders\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T07:10:07.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\AppDbContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Store\\AppDbContext\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\AppDbContext\\AppDbContext.cs",
+              "RelativeToolTip": "Store\\AppDbContext\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAvwBoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:59:03.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\CartItem.cs",
+              "RelativeToolTip": "Store\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T16:57:05.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Product.cs",
+              "RelativeToolTip": "Store\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:35:05.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\appsettings.json",
+              "RelativeDocumentMoniker": "Store\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\appsettings.json",
+              "RelativeToolTip": "Store\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-04T06:07:17.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Category.cs",
+              "RelativeToolTip": "Store\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:32:02.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Store\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Store\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T19:39:19.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "Store\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwBgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T18:01:31.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Color.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Color.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Color.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Color.cs",
+              "RelativeToolTip": "Store\\Models\\Color.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:34:34.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductVariant.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\ProductVariant.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\ProductVariant.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\ProductVariant.cs",
+              "RelativeToolTip": "Store\\Models\\ProductVariant.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA6wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:35:44.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Size.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Size.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Size.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Size.cs",
+              "RelativeToolTip": "Store\\Models\\Size.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:34:17.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Brand.cs",
+              "RelativeToolTip": "Store\\Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:33:57.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Orders\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Store\\Models\\Orders\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Models\\Orders\\OrderItem.cs",
+              "RelativeToolTip": "Store\\Models\\Orders\\OrderItem.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA6wBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T11:36:51.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DashController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\DashController.cs",
+              "RelativeDocumentMoniker": "Store\\Controllers\\DashController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Controllers\\DashController.cs",
+              "RelativeToolTip": "Store\\Controllers\\DashController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T12:40:16.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Admin\\Dash\\Index.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Admin\\Dash\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Admin\\Dash\\Index.cshtml",
+              "RelativeToolTip": "Store\\Views\\Admin\\Dash\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T12:41:38.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Store\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\Projects\\asp\\Store\\Store\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Store\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T12:37:25.621Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

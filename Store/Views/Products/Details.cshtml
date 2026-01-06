@@ -1,0 +1,151 @@
+@model Product
+
+@{
+   ViewData["Title"] = @Model.Name;
+}
+
+<div class="container my-5" dir="rtl">
+   <div class="row">
+      <div class="col-md-6">
+         @if (Model.Images.Any())
+         {
+            <img src="@Model.Images.First().ImageUrl" class="img-fluid rounded shadow" alt="@Model.Name" />
+         }
+         <div class="mt-3 d-flex flex-wrap">
+            @foreach (var image in Model.Images.Skip(1))
+            {
+               <img src="@image.ImageUrl" class="img-thumbnail me-2 mb-2" alt="@Model.Name" style="width: 100px; height: 100px; object-fit: cover;" />
+            }
+         </div>
+      </div>
+      <div class="col-md-6">
+         <h1 class="fw-bold text-dark mb-3">@Model.Name</h1>
+         <p class="text-muted mb-3">@Model.Description</p>
+         <h4 class="text-primary fw-bold mb-3">@Model.Price.ToString("C") ريال</h4>
+         <p class="mb-2"><strong>العلامة التجارية:</strong> @Model.Brand.Name</p>
+         <p class="mb-4"><strong>القسم:</strong> @Model.Category.Name</p>
+
+         @Html.AntiForgeryToken()
+         <form id="addToCartForm" class="bg-light p-4 rounded shadow-sm">
+            <input type="hidden" name="productId" value="@Model.ProductId" />
+            <div class="mb-3">
+               <label class="form-label fw-bold">الحجم:</label>
+               <select name="sizeId" id="sizeSelect" class="form-select" required>
+                  <option value="">اختر الحجم</option>
+                  @foreach (var size in Model.Variants.Select(v => v.Size).Distinct().OrderBy(s => s.Name))
+                  {
+                     <option value="@size.SizeId">@size.Name</option>
+                  }
+               </select>
+            </div>
+            <div class="mb-3">
+               <label class="form-label fw-bold">اللون:</label>
+               <select name="colorId" id="colorSelect" class="form-select" required>
+                  <option value="">اختر اللون</option>
+                  @foreach (var color in Model.Variants.Select(v => v.Color).Distinct().OrderBy(c => c.Name))
+                  {
+                     <option value="@color.ColorId">@color.Name</option>
+                  }
+               </select>
+            </div>
+            <div class="mb-3">
+               <label class="form-label fw-bold">الكمية:</label>
+               <input type="number" name="quantity" id="quantityInput" value="1" min="1" class="form-control" required />
+               <small class="text-muted" id="stockInfo">الكمية المتاحة: اختر الحجم واللون أولاً</small>
+            </div>
+            <button type="submit" id="addToCartBtn" class="btn btn-success btn-lg w-100 fw-bold" disabled>
+               <i class="bi bi-cart-plus me-2"></i>
+               إضافة إلى السلة
+            </button>
+         </form>
+
+         @section Scripts {
+            <script>
+               $(document).ready(function() {
+                  var variants = @Html.Raw(Json.Serialize(Model.Variants.Select(v => new {
+                     SizeId = v.SizeId,
+                     ColorId = v.ColorId,
+                     StockQuantity = v.StockQuantity
+                  })));
+
+                  function updateStockInfo() {
+                     var sizeId = $('#sizeSelect').val();
+                     var colorId = $('#colorSelect').val();
+
+                     if (sizeId && colorId) {
+                        var variant = variants.find(v => v.SizeId == sizeId && v.ColorId == colorId);
+                        if (variant) {
+                           $('#quantityInput').attr('max', variant.StockQuantity);
+                           $('#stockInfo').text('الكمية المتاحة: ' + variant.StockQuantity);
+                           $('#addToCartBtn').prop('disabled', variant.StockQuantity < 1);
+                           if (variant.StockQuantity < 1) {
+                              $('#stockInfo').addClass('text-danger').removeClass('text-muted');
+                           } else {
+                              $('#stockInfo').removeClass('text-danger').addClass('text-muted');
+                           }
+                        } else {
+                           $('#quantityInput').attr('max', 1);
+                           $('#stockInfo').text('هذا المتغير غير متوفر');
+                           $('#stockInfo').addClass('text-danger').removeClass('text-muted');
+                           $('#addToCartBtn').prop('disabled', true);
+                        }
+                     } else {
+                        $('#stockInfo').text('الكمية المتاحة: اختر الحجم واللون أولاً');
+                        $('#stockInfo').removeClass('text-danger').addClass('text-muted');
+                        $('#addToCartBtn').prop('disabled', true);
+                     }
+                  }
+
+                  $('#sizeSelect, #colorSelect').change(updateStockInfo);
+
+                  $('#addToCartForm').on('submit', function(e) {
+                     e.preventDefault();
+
+                     var sizeId = $('#sizeSelect').val();
+                     var colorId = $('#colorSelect').val();
+                     var quantity = $('#quantityInput').val();
+
+                     if (!sizeId || !colorId) {
+                        alert('يرجى اختيار الحجم واللون');
+                        return;
+                     }
+
+                     var variant = variants.find(v => v.SizeId == sizeId && v.ColorId == colorId);
+                     if (!variant || variant.StockQuantity < quantity) {
+                        alert('الكمية المطلوبة غير متوفرة');
+                        return;
+                     }
+
+                     var formData = $(this).serialize();
+
+                     $.ajax({
+                        url: '@Url.Action("AddToCart", "Cart")',
+                        type: 'POST',
+                        data: formData,
+                        success: function(response) {
+                           if (response.success) {
+                              alert(response.message);
+                              // Update cart badge
+                              $.ajax({
+                                 url: '@Url.Action("GetCartItemCount", "Cart")',
+                                 type: 'GET',
+                                 success: function(count) {
+                                    $('.badge').text(count);
+                                 }
+                              });
+                              updateStockInfo(); // Update stock after adding
+                           } else {
+                              alert(response.message);
+                           }
+                        },
+                        error: function() {
+                           alert('حدث خطأ أثناء إضافة المنتج إلى السلة.');
+                        }
+                     });
+                  });
+               });
+            </script>
+         }
+      </div>
+   </div>
+</div>

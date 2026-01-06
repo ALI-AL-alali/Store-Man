@@ -1,0 +1,27 @@
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+public class OrderItem
+{
+    [Key]
+    public int OrderItemId { get; set; }
+
+    [Required]
+    public int OrderId { get; set; }
+
+    [Required]
+    public int ProductId { get; set; }
+
+    [Required]
+    public int VariantId { get; set; }
+
+    [Range(1, 1000)]
+    public int Quantity { get; set; }
+
+    [Column(TypeName = "decimal(18,2)")]
+    public decimal Price { get; set; }
+
+    public Order Order { get; set; }
+    public Product Product { get; set; }
+    public ProductVariant ProductVariant { get; set; }
+}

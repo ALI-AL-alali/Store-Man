@@ -1,0 +1,110 @@
+@model Order
+
+@{
+    ViewData["Title"] = $"تفاصيل الطلب #{Model.OrderId}";
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <h1 class="mb-0 fw-bold">
+                        <i class="bi bi-receipt me-2"></i>
+                        @ViewData["Title"]
+                    </h1>
+                </div>
+                <div class="card-body p-4">
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <h5 class="fw-bold text-dark mb-3">
+                                <i class="bi bi-info-circle me-2"></i>
+                                معلومات الطلب
+                            </h5>
+                            <div class="bg-light p-3 rounded">
+                                <p class="mb-2"><strong>رقم الطلب:</strong> #<span class="text-primary">@Model.OrderId</span></p>
+                                <p class="mb-2"><strong>تاريخ الطلب:</strong> @Model.OrderDate.ToString("yyyy-MM-dd HH:mm")</p>
+                                <p class="mb-2"><strong>الحالة:</strong>
+                                    <span class="badge @(Model.Status == "Pending" ? "bg-warning" : Model.Status == "Completed" ? "bg-success" : "bg-secondary")">
+                                        @Model.Status
+                                    </span>
+                                </p>
+                                <p class="mb-0"><strong>المجموع الكلي:</strong> <span class="text-success fw-bold fs-5">@Model.TotalPrice.ToString("C")</span></p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="fw-bold text-dark mb-3">
+                                <i class="bi bi-person me-2"></i>
+                                معلومات العميل
+                            </h5>
+                            <div class="bg-light p-3 rounded">
+                                <p class="mb-2"><strong>الاسم:</strong> @Model.User.FullName</p>
+                                <p class="mb-0"><strong>البريد الإلكتروني:</strong> @Model.User.Email</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold text-dark mb-3">
+                        <i class="bi bi-list-ul me-2"></i>
+                        منتجات الطلب
+                    </h5>
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>المنتج</th>
+                                    <th>الحجم</th>
+                                    <th>اللون</th>
+                                    <th>الكمية</th>
+                                    <th>السعر</th>
+                                    <th>المجموع</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.Items)
+                                {
+                                    <tr>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                @{
+                                                    var firstImage = item.ProductVariant.Product.Images.FirstOrDefault();
+                                                }
+                                                <img src="@(firstImage?.ImageUrl ?? "/images/no-image.png")" class="img-fluid rounded me-3" alt="@item.ProductVariant.Product.Name" style="width: 50px; height: 50px; object-fit: cover;" />
+                                                <div>
+                                                    <h6 class="mb-0 fw-bold">@item.ProductVariant.Product.Name</h6>
+                                                    <small class="text-muted">@item.ProductVariant.Product.Description</small>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>@item.ProductVariant.Size?.Name</td>
+                                        <td>@item.ProductVariant.Color?.Name</td>
+                                        <td>@item.Quantity</td>
+                                        <td>@item.Price.ToString("C")</td>
+                                        <td class="fw-bold text-primary">@((item.Price * item.Quantity).ToString("C"))</td>
+                                    </tr>
+                                }
+                            </tbody>
+                            <tfoot class="table-dark">
+                                <tr>
+                                    <td colspan="5" class="text-end fw-bold">المجموع الكلي:</td>
+                                    <td class="fw-bold text-success fs-5">@Model.TotalPrice.ToString("C")</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <a href="@Url.Action("Index", "Orders")" class="btn btn-outline-primary me-2">
+                            <i class="bi bi-arrow-left me-2"></i>
+                            العودة إلى الطلبات
+                        </a>
+                        <a href="@Url.Action("Index", "Products")" class="btn btn-warning">
+                            <i class="bi bi-shop me-2"></i>
+                            متابعة التسوق
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

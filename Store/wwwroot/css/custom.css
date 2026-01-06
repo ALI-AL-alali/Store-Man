@@ -1,0 +1,228 @@
+/* Custom styles for Men's Fashion Store */
+
+/* Color Palette */
+:root {
+   --charcoal: #1A1A1B;
+   --black: #000000;
+   --gold: #D4AF37;
+   --white: #FFFFFF;
+   --light-grey: #F8F9FA;
+   --dark-grey: #343A40;
+}
+
+/* Typography */
+body {
+   font-family: 'Inter', sans-serif;
+   background-color: var(--white);
+   color: var(--charcoal);
+}
+
+h1, h2, h3, h4, h5, h6 {
+   font-family: 'Playfair Display', serif;
+   font-weight: 700;
+   color: var(--charcoal);
+}
+
+/* Navigation */
+.navbar-brand {
+   font-size: 1.5rem;
+   font-weight: bold;
+}
+
+.text-gold {
+   color: var(--gold) !important;
+}
+
+.navbar-nav .nav-link {
+   font-weight: 500;
+   transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+   color: var(--gold) !important;
+}
+
+/* Buttons */
+.btn-primary {
+   background-color: var(--gold);
+   border-color: var(--gold);
+   color: var(--black);
+   font-weight: 600;
+}
+
+.btn-primary:hover {
+   background-color: var(--charcoal);
+   border-color: var(--charcoal);
+   color: var(--white);
+}
+
+.btn-outline-primary {
+   border-color: var(--gold);
+   color: var(--gold);
+}
+
+.btn-outline-primary:hover {
+   background-color: var(--gold);
+   border-color: var(--gold);
+   color: var(--black);
+}
+
+/* Product Cards */
+.product-card {
+   border: 1px solid var(--light-grey);
+   border-radius: 8px;
+   overflow: hidden;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+   background-color: var(--white);
+}
+
+.product-card:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+   width: 100%;
+   height: 250px;
+   object-fit: cover;
+   transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+   transform: scale(1.05);
+}
+
+.product-card .card-body {
+   padding: 1rem;
+}
+
+.product-card .card-title {
+   font-size: 1.1rem;
+   font-weight: 600;
+   margin-bottom: 0.5rem;
+}
+
+.product-card .price {
+   font-size: 1.2rem;
+   font-weight: bold;
+   color: var(--gold);
+}
+
+/* Filter Sidebar */
+.filter-sidebar {
+   background-color: var(--light-grey);
+   padding: 1.5rem;
+   border-radius: 8px;
+   margin-bottom: 2rem;
+}
+
+.filter-sidebar h5 {
+   color: var(--charcoal);
+   margin-bottom: 1rem;
+   font-size: 1.1rem;
+}
+
+.filter-sidebar .form-check-label {
+   font-size: 0.9rem;
+}
+
+/* Color Swatches */
+.color-swatch {
+   display: inline-block;
+   width: 30px;
+   height: 30px;
+   border-radius: 50%;
+   margin: 0.25rem;
+   cursor: pointer;
+   border: 2px solid var(--white);
+   transition: border-color 0.3s ease;
+}
+
+.color-swatch:hover {
+   border-color: var(--gold);
+}
+
+/* Hero Section */
+.hero-section {
+   background: linear-gradient(135deg, var(--charcoal) 0%, var(--black) 100%);
+   color: var(--white);
+   padding: 100px 0;
+   text-align: center;
+}
+
+.hero-section h1 {
+   font-size: 3rem;
+   margin-bottom: 1rem;
+   color: var(--gold);
+}
+
+.hero-section p {
+   font-size: 1.2rem;
+   margin-bottom: 2rem;
+}
+
+/* Footer */
+footer {
+   background-color: var(--charcoal);
+   color: var(--white);
+}
+
+footer a {
+   color: var(--light-grey);
+   text-decoration: none;
+   transition: color 0.3s ease;
+}
+
+footer a:hover {
+   color: var(--gold);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+   .hero-section h1 {
+      font-size: 2rem;
+   }
+
+   .navbar-brand {
+      font-size: 1.2rem;
+   }
+
+   .product-card img {
+      height: 200px;
+   }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+   width: 8px;
+}
+
+::-webkit-scrollbar-track {
+   background: var(--light-grey);
+}
+
+::-webkit-scrollbar-thumb {
+   background: var(--gold);
+   border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+   background: var(--charcoal);
+}
+
+/* Loading Animation */
+.loading {
+   display: inline-block;
+   width: 20px;
+   height: 20px;
+   border: 3px solid var(--light-grey);
+   border-radius: 50%;
+   border-top-color: var(--gold);
+   animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+   to {
+      transform: rotate(360deg);
+   }
+}

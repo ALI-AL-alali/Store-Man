@@ -1,0 +1,225 @@
+@model IEnumerable<Store.Models.CartItem>
+
+@{
+    ViewData["Title"] = "السلة";
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <h1 class="mb-0 fw-bold">
+                        <i class="bi bi-cart3 me-2"></i>
+                        @ViewData["Title"]
+                    </h1>
+                </div>
+                @Html.AntiForgeryToken()
+                <div class="card-body p-4">
+                    @if (TempData["Success"] != null)
+                    {
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            @TempData["Success"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+                    @if (TempData["Error"] != null)
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                            @TempData["Error"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    @if (!Model.Any())
+                    {
+                        <div class="text-center py-5">
+                            <i class="bi bi-cart-x display-1 text-muted mb-3"></i>
+                            <h3 class="text-muted fw-bold">السلة فارغة</h3>
+                            <p class="text-muted mb-4">لم تقم بإضافة أي منتجات إلى السلة بعد. ابدأ التسوق الآن!</p>
+                            <a href="@Url.Action("Index", "Products")" class="btn btn-warning btn-lg px-4 py-2">
+                                <i class="bi bi-shop me-2"></i>
+                                تصفح المنتجات
+                            </a>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <h4 class="mb-4 text-dark">
+                                    <i class="bi bi-list-ul me-2"></i>
+                                    منتجاتك (@Model.Count() عنصر)
+                                </h4>
+                                @foreach (var item in Model)
+                                {
+                                    <div class="card mb-3 border-0 shadow-sm product-card" data-cart-item-id="@item.CartItemId">
+                                        <div class="card-body p-3">
+                                            <div class="row align-items-center">
+                                                <div class="col-md-3 col-sm-4">
+                                                    @{
+                                                        var firstImage = item.ProductVariant.Product.Images.FirstOrDefault();
+                                                    }
+                                                    <img src="@(firstImage?.ImageUrl ?? "/images/no-image.png")" class="img-fluid rounded shadow-sm" alt="@item.ProductVariant.Product.Name" style="max-height: 100px; object-fit: cover;" />
+                                                </div>
+                                                <div class="col-md-4 col-sm-8">
+                                                    <h6 class="card-title fw-bold mb-1">@item.ProductVariant.Product.Name</h6>
+                                                    <p class="card-text text-muted small mb-2">@item.ProductVariant.Product.Description</p>
+                                                    <div class="d-flex flex-wrap gap-2">
+                                                        <small class="badge bg-light text-dark">
+                                                            <i class="bi bi-arrows-angle-expand me-1"></i>
+                                                            الحجم: @item.ProductVariant.Size?.Name
+                                                        </small>
+                                                        <small class="badge bg-light text-dark">
+                                                            <i class="bi bi-palette me-1"></i>
+                                                            اللون: @item.ProductVariant.Color?.Name
+                                                        </small>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-2 col-sm-6 mt-3 mt-md-0">
+                                                    <label class="form-label small fw-bold">الكمية</label>
+                                                    <div class="input-group input-group-sm">
+                                                        <button class="btn btn-outline-secondary" type="button" onclick="updateQuantity(@item.CartItemId, @item.Quantity - 1)" @(@item.Quantity <= 1 ? "disabled" : "")>
+                                                            <i class="bi bi-dash"></i>
+                                                        </button>
+                                                        <input type="number" class="form-control text-center fw-bold" value="@item.Quantity" min="1" max="@item.ProductVariant.StockQuantity" onchange="updateQuantity(@item.CartItemId, parseInt(this.value))" style="max-width: 60px;" @(@item.ProductVariant.StockQuantity < 1 ? "disabled" : "")>
+                                                        <button class="btn btn-outline-secondary" type="button" onclick="updateQuantity(@item.CartItemId, @item.Quantity + 1)" @(@item.Quantity >= item.ProductVariant.StockQuantity ? "disabled" : "")>
+                                                            <i class="bi bi-plus"></i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-2 col-sm-4 mt-3 mt-md-0 text-center">
+                                                    <p class="fw-bold text-primary mb-2 fs-5">@(item.ProductVariant.Product.Price * item.Quantity).ToString("C")</p>
+                                                    <button class="btn btn-outline-danger btn-sm w-100" onclick="removeFromCart(@item.CartItemId)">
+                                                        <i class="bi bi-trash me-1"></i>
+                                                        حذف
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="card border-0 shadow sticky-top" style="top: 20px;">
+                                    <div class="card-header text-center" style="background: linear-gradient(135deg, var(--dark-main), var(--dark-secondary)); color: var(--gold);">
+                                        <h5 class="mb-0 fw-bold">
+                                            <i class="bi bi-receipt me-2"></i>
+                                            ملخص الطلب
+                                        </h5>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="d-flex justify-content-between mb-3 pb-3 border-bottom">
+                                            <span class="fw-bold">عدد المنتجات:</span>
+                                            <span class="fw-bold text-primary">@Model.Sum(i => i.Quantity)</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between mb-4">
+                                            <span class="fw-bold fs-5">المجموع الكلي:</span>
+                                            <span class="fw-bold text-success fs-4">@Model.Sum(i => i.ProductVariant.Product.Price * i.Quantity).ToString("C")</span>
+                                        </div>
+                                        <button class="btn btn-success w-100 mb-3 py-2 fw-bold" onclick="checkout()">
+                                            <i class="bi bi-credit-card me-2"></i>
+                                            إتمام الشراء
+                                        </button>
+                                        <a href="@Url.Action("Index", "Products")" class="btn btn-outline-primary w-100 py-2">
+                                            <i class="bi bi-arrow-left me-2"></i>
+                                            متابعة التسوق
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function updateQuantity(cartItemId, quantity) {
+            if (quantity < 1) {
+                alert('الكمية يجب أن تكون على الأقل 1');
+                return;
+            }
+
+            $.ajax({
+                url: '@Url.Action("UpdateQuantity", "Cart")',
+                type: 'POST',
+                data: {
+                    cartItemId: cartItemId,
+                    quantity: quantity,
+                    __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val()
+                },
+                success: function (response) {
+                    if (response.success) {
+                        location.reload();
+                    } else {
+                        alert(response.message || 'حدث خطأ أثناء تحديث الكمية');
+                    }
+                },
+                error: function () {
+                    alert('حدث خطأ في الشبكة. يرجى المحاولة مرة أخرى.');
+                }
+            });
+        }
+
+        function removeFromCart(cartItemId) {
+            if (confirm('هل أنت متأكد من حذف هذا المنتج من السلة؟\n\nسيتم حذف المنتج نهائياً ولا يمكن التراجع عن هذا الإجراء.')) {
+                // Show loading state
+                var btn = $('button[onclick="removeFromCart(' + cartItemId + ')"]');
+                btn.prop('disabled', true).html('<i class="bi bi-hourglass-split me-1"></i> جاري الحذف...');
+
+                $.ajax({
+                    url: '@Url.Action("RemoveFromCart", "Cart")',
+                    type: 'POST',
+                    data: { cartItemId: cartItemId, __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val() },
+                    success: function (response) {
+                        if (response.success) {
+                            location.reload();
+                        } else {
+                            alert('خطأ: ' + (response.message || 'حدث خطأ أثناء حذف المنتج'));
+                            btn.prop('disabled', false).html('<i class="bi bi-trash me-1"></i> حذف');
+                        }
+                    },
+                    error: function () {
+                        alert('حدث خطأ في الشبكة. يرجى المحاولة مرة أخرى.');
+                        btn.prop('disabled', false).html('<i class="bi bi-trash me-1"></i> حذف');
+                    }
+                });
+            }
+        }
+
+        function checkout() {
+            if (confirm('هل أنت متأكد من إتمام عملية الشراء؟\n\nسيتم إنشاء طلب جديد وسيتم خصم الكميات من المخزون.')) {
+                // Show loading state
+                var btn = $('button[onclick="checkout()"]');
+                btn.prop('disabled', true).html('<i class="bi bi-hourglass-split me-2"></i> جاري إتمام الشراء...');
+
+                $.ajax({
+                    url: '@Url.Action("Create", "Orders")',
+                    type: 'POST',
+                    data: {
+                        __RequestVerificationToken: $('input[name="__RequestVerificationToken"]').val()
+                    },
+                    success: function (response) {
+                        if (response.success) {
+                            alert('تم إنشاء الطلب بنجاح! شكراً لتسوقك معنا.');
+                            window.location.href = '@Url.Action("Details", "Orders", new { id = "__orderId__" })'.replace('__orderId__', response.orderId);
+                        } else {
+                            alert('خطأ: ' + (response.message || 'حدث خطأ أثناء إتمام الشراء'));
+                            btn.prop('disabled', false).html('<i class="bi bi-credit-card me-2"></i> إتمام الشراء');
+                        }
+                    },
+                    error: function () {
+                        alert('حدث خطأ في الشبكة. يرجى المحاولة مرة أخرى.');
+                        btn.prop('disabled', false).html('<i class="bi bi-credit-card me-2"></i> إتمام الشراء');
+                    }
+                });
+            }
+        }
+    </script>
+}

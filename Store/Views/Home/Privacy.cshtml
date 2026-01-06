@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "سياسة الخصوصية";
+}
+
+<div class="container my-5" dir="rtl">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center py-4 rounded-top-3">
+                    <h1 class="mb-0 fw-bold">
+                        <i class="bi bi-shield-check me-2"></i>
+                        @ViewData["Title"]
+                    </h1>
+                </div>
+                <div class="card-body p-4">
+                    <h4 class="fw-bold mb-3">جمع المعلومات</h4>
+                    <p class="mb-4">نحن نقوم بجمع المعلومات التي تقدمها لنا عند التسجيل أو إجراء عملية شراء، مثل الاسم، البريد الإلكتروني، ورقم الهاتف.</p>
+
+                    <h4 class="fw-bold mb-3">استخدام المعلومات</h4>
+                    <p class="mb-4">نستخدم معلوماتك لمعالجة الطلبات، تحسين خدماتنا، وإرسال تحديثات حول المنتجات والعروض.</p>
+
+                    <h4 class="fw-bold mb-3">حماية المعلومات</h4>
+                    <p class="mb-4">نتخذ تدابير أمنية لحماية معلوماتك الشخصية من الوصول غير المصرح به أو التغيير أو الكشف.</p>
+
+                    <h4 class="fw-bold mb-3">مشاركة المعلومات</h4>
+                    <p class="mb-4">لا نبيع أو نؤجر أو نشارك معلوماتك الشخصية مع أطراف ثالثة إلا كما هو مطلوب قانونياً أو لأغراض الخدمة.</p>
+
+                    <h4 class="fw-bold mb-3">حقوقك</h4>
+                    <p class="mb-4">لديك الحق في الوصول إلى معلوماتك الشخصية، تصحيحها، أو حذفها. يرجى الاتصال بنا لأي استفسارات.</p>
+
+                    <div class="text-center mt-4">
+                        <a href="@Url.Action("Index", "Home")" class="btn btn-primary">
+                            <i class="bi bi-house me-1"></i>
+                            العودة للرئيسية
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

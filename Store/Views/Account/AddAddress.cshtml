@@ -1,0 +1,94 @@
+@model Store.Models.Address
+
+@{
+    ViewData["Title"] = "إضافة عنوان";
+}
+
+<div class="container my-5" dir="rtl">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <h1 class="mb-0 fw-bold">
+                        <i class="bi bi-geo-alt me-2"></i>
+                        @ViewData["Title"]
+                    </h1>
+                    <p class="mb-0 mt-2 small">أضف عنواناً جديداً للتوصيل</p>
+                </div>
+                <div class="card-body p-4">
+                    <form method="post" asp-action="AddAddress" class="address-form">
+                        <div class="mb-3">
+                            <label for="Street" class="form-label fw-bold">
+                                <i class="bi bi-house me-2"></i>
+                                الشارع والرقم
+                            </label>
+                            <input type="text" class="form-control form-control-lg" id="Street" name="Street" asp-for="Street" required>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="City" class="form-label fw-bold">
+                                    <i class="bi bi-building me-2"></i>
+                                    المدينة
+                                </label>
+                                <input type="text" class="form-control form-control-lg" id="City" name="City" asp-for="City" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="State" class="form-label fw-bold">
+                                    <i class="bi bi-map me-2"></i>
+                                    المحافظة
+                                </label>
+                                <input type="text" class="form-control form-control-lg" id="State" name="State" asp-for="State">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="ZipCode" class="form-label fw-bold">
+                                    <i class="bi bi-postage me-2"></i>
+                                    الرمز البريدي
+                                </label>
+                                <input type="text" class="form-control form-control-lg" id="ZipCode" name="ZipCode" asp-for="ZipCode">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="Country" class="form-label fw-bold">
+                                    <i class="bi bi-globe me-2"></i>
+                                    الدولة
+                                </label>
+                                <input type="text" class="form-control form-control-lg" id="Country" name="Country" asp-for="Country" value="Syria">
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a href="@Url.Action("Profile", "Account")" class="btn btn-outline-secondary btn-lg">
+                                <i class="bi bi-arrow-left me-1"></i>
+                                العودة للملف الشخصي
+                            </a>
+                            <button type="submit" class="btn btn-success btn-lg">
+                                <i class="bi bi-check-circle me-2"></i>
+                                إضافة العنوان
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Form validation
+        (function() {
+            'use strict';
+            const forms = document.querySelectorAll('.address-form');
+            Array.prototype.slice.call(forms).forEach(function(form) {
+                form.addEventListener('submit', function(event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                    }
+                    form.classList.add('was-validated');
+                }, false);
+            });
+        })();
+    </script>
+}

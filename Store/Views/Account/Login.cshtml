@@ -1,0 +1,128 @@
+@model Store.Models.ViewModels.LoginViewModel
+
+@{
+    ViewData["Title"] = "تسجيل الدخول";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow-lg border-0 rounded-3">
+                <div class="card-header bg-primary text-white text-center py-4 rounded-top-3">
+                    <h2 class="mb-0 fw-bold">
+                        <i class="bi bi-box-arrow-in-right me-2"></i>
+                        @ViewData["Title"]
+                    </h2>
+                    <p class="mb-0 mt-2 small">أدخل بياناتك للوصول إلى حسابك</p>
+                </div>
+                <div class="card-body p-4">
+                    @if (ViewData.ModelState.Any(x => x.Value.Errors.Any()))
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                            <strong>خطأ في تسجيل الدخول:</strong>
+                            <ul class="mb-0 mt-2">
+                                @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                                {
+                                    <li>@error.ErrorMessage</li>
+                                }
+                            </ul>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <form method="post" asp-action="Login" class="user-form">
+                        <div class="mb-4">
+                            <label for="email" class="form-label fw-bold">
+                                <i class="bi bi-envelope me-2"></i>
+                                البريد الإلكتروني
+                            </label>
+                            <input type="email" class="form-control form-control-lg" id="email" name="Email" asp-for="Email" required placeholder="أدخل بريدك الإلكتروني">
+                            <div class="invalid-feedback">
+                                يرجى إدخال بريد إلكتروني صحيح.
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="password" class="form-label fw-bold">
+                                <i class="bi bi-lock me-2"></i>
+                                كلمة المرور
+                            </label>
+                            <div class="input-group">
+                                <input type="password" class="form-control form-control-lg" id="password" name="Password" asp-for="Password" required placeholder="أدخل كلمة المرور">
+                                <button class="btn btn-outline-secondary" type="button" id="togglePassword">
+                                    <i class="bi bi-eye"></i>
+                                </button>
+                            </div>
+                            <div class="invalid-feedback">
+                                يرجى إدخال كلمة المرور.
+                            </div>
+                        </div>
+
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe" name="RememberMe" asp-for="RememberMe">
+                            <label class="form-check-label" for="rememberMe">
+                                تذكرني
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100 mb-3 fw-bold">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>
+                            تسجيل الدخول
+                        </button>
+                    </form>
+
+                    <div class="text-center">
+                        <p class="mb-2">ليس لديك حساب؟</p>
+                        <a href="@Url.Action("Register", "Account")" class="btn btn-outline-success btn-sm">
+                            <i class="bi bi-person-plus me-1"></i>
+                            إنشاء حساب جديد
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="@Url.Action("Index", "Home")" class="text-decoration-none">
+                    <i class="bi bi-house me-1"></i>
+                    العودة إلى الصفحة الرئيسية
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Toggle password visibility
+        document.getElementById('togglePassword').addEventListener('click', function() {
+            const passwordField = document.getElementById('password');
+            const icon = this.querySelector('i');
+
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+                icon.classList.remove('bi-eye');
+                icon.classList.add('bi-eye-slash');
+            } else {
+                passwordField.type = 'password';
+                icon.classList.remove('bi-eye-slash');
+                icon.classList.add('bi-eye');
+            }
+        });
+
+        // Form validation
+        (function() {
+            'use strict';
+            const forms = document.querySelectorAll('.user-form');
+            Array.prototype.slice.call(forms).forEach(function(form) {
+                form.addEventListener('submit', function(event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                    }
+                    form.classList.add('was-validated');
+                }, false);
+            });
+        })();
+    </script>
+}

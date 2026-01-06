@@ -1,0 +1,96 @@
+@using Store.Models
+
+@model IEnumerable<Product>
+
+@{
+   ViewData["Title"] = "المنتجات";
+}
+
+<div class="container my-5" dir="rtl">
+    <div class="row justify-content-center">
+        <div class="col-lg-12">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <h1 class="mb-0 fw-bold">
+                        <i class="bi bi-shop me-2"></i>
+                        @ViewData["Title"]
+                    </h1>
+                    <p class="mb-0 mt-2 small">اكتشف مجموعتنا المتنوعة من المنتجات</p>
+                </div>
+                <div class="card-body p-4">
+                    <!-- Filters -->
+                    <form method="get" class="mb-4 bg-light p-3 rounded">
+                        <h5 class="fw-bold mb-3">
+                            <i class="bi bi-funnel me-2"></i>
+                            تصفية المنتجات
+                        </h5>
+                        <div class="row">
+                            <div class="col-md-3 mb-3">
+                                <label class="form-label fw-bold">القسم</label>
+                                <select name="categoryId" class="form-select">
+                                    <option value="">جميع الأقسام</option>
+                                    @foreach (var category in ViewBag.Categories as IEnumerable<Category>)
+                                    {
+                                        <option value="@category.CategoryId" selected="@(ViewBag.SelectedCategoryId?.ToString() == category.CategoryId.ToString())">@category.Name</option>
+                                    }
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">البحث</label>
+                                <input type="text" name="search" value="@ViewBag.SearchTerm" class="form-control" placeholder="ابحث عن منتج..." />
+                            </div>
+                            <div class="col-md-3 mb-3 d-flex align-items-end">
+                                <button type="submit" class="btn btn-primary w-100">
+                                    <i class="bi bi-search me-2"></i>
+                                    بحث
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    @if (!Model.Any())
+                    {
+                        <div class="text-center py-5">
+                            <i class="bi bi-search display-1 text-muted mb-3"></i>
+                            <h3 class="text-muted fw-bold">لا توجد منتجات</h3>
+                            <p class="text-muted">لم نجد أي منتجات تطابق معايير البحث الخاصة بك.</p>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="row">
+                            @foreach (var product in Model)
+                            {
+                                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                                    <div class="card h-100 shadow-sm border-0 product-card">
+                                        @if (product.Images.Any())
+                                        {
+                                            <img src="@product.Images.First().ImageUrl" class="card-img-top" alt="@product.Name" style="height: 200px; object-fit: cover;" />
+                                        }
+                                        else
+                                        {
+                                            <div class="card-img-top bg-light d-flex align-items-center justify-content-center" style="height: 200px;">
+                                                <i class="bi bi-image display-4 text-muted"></i>
+                                            </div>
+                                        }
+                                        <div class="card-body d-flex flex-column">
+                                            <h6 class="card-title fw-bold text-dark mb-2">@product.Name</h6>
+                                            <p class="card-text text-muted small mb-2">@product.Description</p>
+                                            <div class="mt-auto">
+                                                <p class="fw-bold text-primary mb-2">@product.Price.ToString("C") ريال</p>
+                                                <a href="@Url.Action("Details", "Products", new { id = product.ProductId })" class="btn btn-primary btn-sm w-100">
+                                                    <i class="bi bi-eye me-1"></i>
+                                                    عرض التفاصيل
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

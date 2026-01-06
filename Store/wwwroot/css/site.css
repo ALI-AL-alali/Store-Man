@@ -1,0 +1,134 @@
+/* Luxury Dark Men's Fashion Theme */
+:root {
+  --gold: #f1c40f;
+  --dark-main: #1f1f1f;
+  --dark-secondary: #2c2c2c;
+  --dark-gradient-start: #1f1f1f;
+  --dark-gradient-end: #3a3a3a;
+  --text-primary: #f1f1f1;
+  --text-secondary: #cccccc;
+  --shadow-dark: rgba(0,0,0,0.3);
+  --shadow-gold: rgba(241,196,15,0.5);
+}
+
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+body {
+  background: linear-gradient(135deg, var(--dark-gradient-start), var(--dark-gradient-end));
+  color: var(--text-primary);
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Override Bootstrap classes */
+.bg-dark {
+  background-color: var(--dark-main) !important;
+}
+
+.bg-primary {
+  background-color: var(--gold) !important;
+}
+
+.text-primary {
+  color: var(--gold) !important;
+}
+
+.text-dark {
+  color: var(--text-primary) !important;
+}
+
+.btn-warning {
+  background-color: var(--gold) !important;
+  border-color: var(--gold) !important;
+  color: var(--dark-main) !important;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #e6b800 !important;
+  border-color: #e6b800 !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px var(--shadow-gold);
+}
+
+.btn-outline-warning {
+  border-color: var(--gold) !important;
+  color: var(--gold) !important;
+}
+
+.btn-outline-warning:hover {
+  background-color: var(--gold) !important;
+  border-color: var(--gold) !important;
+  color: var(--dark-main) !important;
+}
+
+.card {
+  background-color: var(--dark-secondary) !important;
+  border: none !important;
+  border-radius: 15px !important;
+  color: var(--text-primary) !important;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 30px var(--shadow-dark);
+  transform: translateY(-5px);
+}
+
+.form-control {
+  background-color: var(--dark-main) !important;
+  border: 1px solid var(--gold) !important;
+  color: var(--text-primary) !important;
+  border-radius: 8px !important;
+}
+
+.form-control:focus {
+  background-color: var(--dark-main) !important;
+  border-color: var(--gold) !important;
+  color: var(--text-primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(241, 196, 15, 0.25) !important;
+}
+
+.navbar {
+  background: linear-gradient(135deg, var(--dark-main), var(--dark-secondary)) !important;
+  border-bottom: 2px solid var(--gold);
+}
+
+.footer {
+  background: linear-gradient(135deg, var(--dark-main), var(--dark-secondary)) !important;
+  border-top: 2px solid var(--gold);
+}
+
+.alert-success {
+  background-color: rgba(40, 167, 69, 0.1) !important;
+  border-color: #28a745 !important;
+  color: #d4edda !important;
+}
+
+.alert-danger {
+  background-color: rgba(220, 53, 69, 0.1) !important;
+  border-color: #dc3545 !important;
+  color: #f5c6cb !important;
+}
+
+.badge {
+  background-color: var(--gold) !important;
+  color: var(--dark-main) !important;
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(241, 196, 15, 0.25) !important;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}

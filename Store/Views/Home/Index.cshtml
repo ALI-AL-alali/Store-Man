@@ -1,0 +1,78 @@
+﻿@{
+    ViewData["Title"] = "الرئيسية";
+}
+
+<!-- ================= HERO SECTION ================= -->
+<div class="text-center py-5 rounded mb-4 shadow" style="background: linear-gradient(135deg, var(--dark-main), var(--dark-secondary)); color: var(--gold);">
+    <h1 class="display-4 fw-bold">مرحبًا بك في Men's Store</h1>
+    <p class="lead" style="color: var(--text-secondary);">أفضل تشكيلات الملابس الرجالية العصرية والرسمية</p>
+    <a href="@Url.Action("Index", "Products")"
+       class="btn btn-warning btn-lg mt-3 fw-bold shadow-sm">
+        تسوق الآن
+    </a>
+</div>
+
+<!-- ================= QUICK CATEGORIES ================= -->
+<div class="row mb-5">
+    @foreach (var cat in ViewBag.Categories)
+    {
+        <div class="col-md-3 mb-3">
+            <div class="card h-100 shadow-lg border-0" style="transition: transform 0.3s; cursor: pointer;"
+                 onmouseover="this.style.transform='translateY(-5px)';"
+                 onmouseout="this.style.transform='translateY(0)';">
+                <div class="card-body text-center" style="background-color: #2c2c2c; color: #f1f1f1; border-radius: 10px;">
+                    <h5 class="card-title fw-bold">@cat.Name</h5>
+                    <a href="@Url.Action("Index", "Products", new { categoryId = cat.CategoryId })"
+                       class="btn btn-outline-warning btn-sm mt-2 fw-bold">
+                        عرض المنتجات
+                    </a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<!-- ================= LATEST PRODUCTS ================= -->
+<h3 class="mb-4 text-dark fw-bold">أحدث المنتجات</h3>
+<div class="row">
+    @if (ViewBag.LatestProducts != null)
+    {
+        @foreach (var product in ViewBag.LatestProducts)
+        {
+            <div class="col-md-3 mb-4">
+                <div class="card h-100 shadow-lg border-0" style="transition: transform 0.3s; cursor: pointer;"
+                     onmouseover="this.style.transform='translateY(-5px)';"
+                     onmouseout="this.style.transform='translateY(0)';">
+                    @{
+                        var firstImage = ((IEnumerable<ProductImage>)product.Images).FirstOrDefault();
+                    }
+                    <img src="@firstImage?.ImageUrl" class="card-img-top" alt="@product.Name"
+                         style="height: 250px; object-fit: cover; border-top-left-radius:10px; border-top-right-radius:10px;" />
+                    <div class="card-body" style="background-color: #1f1f1f; color: #f1f1f1; border-radius: 0 0 10px 10px;">
+                        <h5 class="card-title fw-bold">@product.Name</h5>
+                        <p class="card-text text-truncate">@product.Description</p>
+                        <p class="fw-bold text-warning">@product.Price.ToString("C")</p>
+                        <a href="@Url.Action("Details", "Products", new { id = product.ProductId })"
+                           class="btn btn-warning btn-sm fw-bold text-dark w-100">
+                            عرض المنتج
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+</div>
+
+<!-- ================= ADDITIONAL STYLING ================= -->
+@section Scripts {
+    <style>
+        .btn-warning:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(241, 196, 15, 0.5);
+        }
+
+        .card:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+    </style>
+}
